@@ -1,0 +1,16 @@
+{
+  "source_counts": {
+    "charger_location": 1937,
+    "charger_characteristic": 1956,
+    "augmentation_match": 694,
+    "charging_operator": 43,
+    "geographic_region": 30,
+    "pipeline_metadata": 9
+  },
+  "source_sha256": "10f2d296c71d7bbb74a61bc3e24e420a6a429f4cfbf0c452931b0255838ef830",
+  "eligible_full_locations": 430,
+  "selected_locations": 430,
+  "selected_source_records": 433,
+  "scope": "full eligible operational DC list",
+  "urban_rule": "A1 SA4 name begins Sydney; all other SA4 regional (modelling proxy)"
+}

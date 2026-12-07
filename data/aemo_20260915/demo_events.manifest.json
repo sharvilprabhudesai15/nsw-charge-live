@@ -1,0 +1,12 @@
+{
+  "station_id": "loc_36aa62d0a0702b525702",
+  "events": 464,
+  "types": {
+    "price_update": 10,
+    "session_start": 14,
+    "meter": 426,
+    "session_end": 14
+  },
+  "minimum_seconds": 46.300000000000004,
+  "recommended_demo_delay": 0.1
+}

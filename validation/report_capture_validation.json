@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "captures": [
+    {
+      "action": "saved",
+      "path": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/report/website_overview.png",
+      "observed": {
+        "title": "NSW Charge live dashboard",
+        "mode": " Saved replay evidence",
+        "connection": "",
+        "station": "441 Kiewa St, Albury NSW 2640, Australia",
+        "metrics": "Active sessions\n3\nAt the saved event state\nCompleted sessions\n7\nUnique session ends\nCompleted energy\n182.18\nkWh \u00b7 excludes active energy\nSimulated revenue\n$128.59\nAUD \u00b7 completed sessions\nUnique events\n687\n687 delivery records",
+        "timezone": "Australia/Sydney"
+      }
+    },
+    {
+      "action": "overview",
+      "path": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/report/appendix_map_crop.png",
+      "observed": {
+        "title": "NSW Charge live dashboard",
+        "mode": " Saved replay evidence",
+        "connection": "",
+        "station": "441 Kiewa St, Albury NSW 2640, Australia",
+        "metrics": "Active sessions\n3\nAt the saved event state\nCompleted sessions\n7\nUnique session ends\nCompleted energy\n182.18\nkWh \u00b7 excludes active energy\nSimulated revenue\n$128.59\nAUD \u00b7 completed sessions\nUnique events\n687\n687 delivery records",
+        "timezone": "Australia/Sydney"
+      }
+    },
+    {
+      "action": "document",
+      "path": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/report/sharp_popup.png",
+      "observed": {
+        "title": "Received popup detail export"
+      }
+    },
+    {
+      "action": "document",
+      "path": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/report/sharp_curve.png",
+      "observed": {
+        "title": "26 received one-minute meter readings"
+      }
+    },
+    {
+      "action": "document",
+      "path": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/report/appendix_connector.png",
+      "observed": {
+        "title": "Verified connector popup detail"
+      }
+    }
+  ]
+}

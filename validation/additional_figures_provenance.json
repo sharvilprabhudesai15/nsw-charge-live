@@ -1,0 +1,17 @@
+{
+  "data_source": "website/nsw-ev-dashboard/dist/data.json",
+  "source_sha256": "a204e0709666d4aacbff1517a9fecc0754377c67ce2dd7a104009c31884feb6c",
+  "resolution_dpi": 400,
+  "figures": [
+    "additional_regions_stations.png",
+    "additional_power_battery.png",
+    "additional_durations.png",
+    "additional_events_delivery.png"
+  ],
+  "scopes": {
+    "regions_stations_and_durations": "offline-cache-20260915; 4064 completed sessions, offline SQL validation",
+    "power_battery": "network-1min; 687 received MQTT events; Albury connector 1, 17 one-minute points",
+    "events_delivery": "rubric-capture-01; 464 unique MQTT events, 929 deliveries"
+  },
+  "no_reference_dataset_totals_copied": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "exact_notebook_code_cells_executed": true,
+  "dashboard_http_status": 200,
+  "metrics_after_duplicate": {
+    "active_sessions": 0,
+    "completed_sessions": 24,
+    "completed_energy_kwh": 648.81,
+    "simulated_revenue_aud": 411.4699999999999,
+    "mean_charging_minutes": 29.916666666666668,
+    "mean_connected_minutes": 34.40347222222223,
+    "unique_events": 1257,
+    "deliveries": 2514,
+    "invalid_deliveries": 0,
+    "last_event_ts": "2026-09-15 08:28:58+00:00",
+    "last_receipt_ts": "2026-10-31 03:03:00.128361+00:00",
+    "average_current_price": 0.6728139534883721,
+    "reporting_stations": 430,
+    "occupied_connectors": 0,
+    "reporting_connectors": 1644,
+    "in_progress_energy_kwh": 0
+  },
+  "source_zip_sha256": "58693c2bb6f5f4c864f658df14be1421a72c8de4c42d3a61fa12e68dc3dd817e",
+  "stop_services_setting": true,
+  "unit_tests": 54,
+  "code_and_data_match_fixed_release": true,
+  "cleanup_only": "Mac metadata, bytecode and prior runtime output removed; manifest regenerated; application files unchanged."
+}

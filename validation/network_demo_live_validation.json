@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "run_id": "network-1min",
+  "metrics": {
+    "active_sessions": 0,
+    "completed_sessions": 24,
+    "completed_energy_kwh": 648.8099999999998,
+    "simulated_revenue_aud": 411.46999999999997,
+    "mean_charging_minutes": 29.916666666666668,
+    "mean_connected_minutes": 34.40347222222223,
+    "unique_events": 1257,
+    "deliveries": 1257,
+    "invalid_deliveries": 0,
+    "last_event_ts": "2026-09-15 08:28:58+00:00",
+    "last_receipt_ts": "2026-10-30 04:36:21.942084+00:00",
+    "average_current_price": 0.6728139534883721,
+    "reporting_stations": 430,
+    "occupied_connectors": 0,
+    "reporting_connectors": 1644,
+    "in_progress_energy_kwh": 0
+  },
+  "event_counts": {
+    "session_end": 24,
+    "session_start": 24,
+    "meter": 718,
+    "price_update": 491
+  },
+  "minimum_observed_publish_interval": 0.10014475,
+  "scope": "real MQTT persistence, event types, analytics and application publication log; browser behaviour requires visual checks"
+}

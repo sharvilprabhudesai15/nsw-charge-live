@@ -1,0 +1,76 @@
+{
+  "station_id": "loc_a7d248d4b07524d40a6e",
+  "source_location_id": "loc_a7d248d4b07524d40a6e",
+  "station_name": "27 Dalton St, Parkes NSW 2870, Australia",
+  "station_address": "27 Dalton St, Parkes NSW 2870, Australia",
+  "postcode": "2870",
+  "latitude": -33.13720725,
+  "longitude": 148.17261761,
+  "sa4_code": "103",
+  "sa4_name": "Central West",
+  "operator_name": "NRMA",
+  "connector_types": "CCS (Type 2); CHAdeMO",
+  "number_of_plugs": 2,
+  "max_rating_kw": 75.0,
+  "site_type": "regional",
+  "price_per_kwh": 0.66,
+  "effective_ts": "2026-09-14 23:00:00+00:00",
+  "occupied": 0,
+  "station_completed_sessions": 2,
+  "station_completed_energy_kwh": 25.91,
+  "station_revenue_aud": 17.27,
+  "received_event": true,
+  "price_event_count": 6,
+  "min_price": 0.66,
+  "max_price": 0.74,
+  "price_history": [
+    {
+      "run_id": "network-1min",
+      "event_id": "d90dc53e992825bd77a8301b3fa27d51",
+      "station_id": "loc_a7d248d4b07524d40a6e",
+      "effective_ts": "2026-09-14 14:00:00+00:00",
+      "price_per_kwh": 0.74,
+      "wholesale_per_kwh": 0.0704
+    },
+    {
+      "run_id": "network-1min",
+      "event_id": "25dd565ee2675149b4aa4d72d14909d1",
+      "station_id": "loc_a7d248d4b07524d40a6e",
+      "effective_ts": "2026-09-14 15:00:00+00:00",
+      "price_per_kwh": 0.73,
+      "wholesale_per_kwh": 0.0663
+    },
+    {
+      "run_id": "network-1min",
+      "event_id": "75289f770c2e55b8d939996c2eadcc81",
+      "station_id": "loc_a7d248d4b07524d40a6e",
+      "effective_ts": "2026-09-14 17:00:00+00:00",
+      "price_per_kwh": 0.74,
+      "wholesale_per_kwh": 0.069
+    },
+    {
+      "run_id": "network-1min",
+      "event_id": "f804909ecbc9303a0916e9b603ce44d1",
+      "station_id": "loc_a7d248d4b07524d40a6e",
+      "effective_ts": "2026-09-14 21:00:00+00:00",
+      "price_per_kwh": 0.68,
+      "wholesale_per_kwh": 0.0135
+    },
+    {
+      "run_id": "network-1min",
+      "event_id": "7fdb36fbeb32f2c5479d5b4d7b846837",
+      "station_id": "loc_a7d248d4b07524d40a6e",
+      "effective_ts": "2026-09-14 22:00:00+00:00",
+      "price_per_kwh": 0.67,
+      "wholesale_per_kwh": 0.0034
+    },
+    {
+      "run_id": "network-1min",
+      "event_id": "6e07d50b70c92d822880b13d3132bed9",
+      "station_id": "loc_a7d248d4b07524d40a6e",
+      "effective_ts": "2026-09-14 23:00:00+00:00",
+      "price_per_kwh": 0.66,
+      "wholesale_per_kwh": -0.0064
+    }
+  ]
+}

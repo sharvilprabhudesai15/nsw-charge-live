@@ -1,0 +1,77 @@
+{
+  "checks": {
+    "station_uniqueness": true,
+    "unique_session_ids": true,
+    "lifecycle_capacity_no_overlapping_connected_sessions": true,
+    "meter_references_energy_physics_and_soc": true,
+    "meter_sampling_interval_matches_generation_manifest": true,
+    "four_types_stable_ids_order_and_price_suppression": true,
+    "a1_exact_location_mapping": true,
+    "no_upcoming_or_ac_source_records": true,
+    "dashboard_metrics_equal_direct_sql_and_occupancy_valid": true,
+    "observed_run_metrics": {
+      "active_sessions": 0,
+      "completed_sessions": 4064,
+      "completed_energy_kwh": 102641.13000000002,
+      "simulated_revenue_aud": 69570.22999999998,
+      "mean_charging_minutes": 30.660187007874015,
+      "mean_connected_minutes": 33.65992043963256,
+      "unique_events": 137031,
+      "deliveries": 137031,
+      "invalid_deliveries": 0,
+      "last_event_ts": "2026-09-15 15:10:07+00:00",
+      "last_receipt_ts": "2026-10-30 04:38:59.662047+00:00",
+      "average_current_price": 0.6745813953488372,
+      "reporting_stations": 430,
+      "occupied_connectors": 0,
+      "reporting_connectors": 1644,
+      "in_progress_energy_kwh": 0
+    }
+  },
+  "csv_rows": {
+    "stations": 430,
+    "prices": 10320,
+    "sessions": 4064,
+    "meters": 124603
+  },
+  "events": 137031,
+  "event_counts": {
+    "price_update": 4300,
+    "session_start": 4064,
+    "meter": 124603,
+    "session_end": 4064
+  },
+  "minimum_replay_seconds": 13703.0,
+  "wholesale": {
+    "source": "real AEMO NSW1 original CSV",
+    "sources": [
+      {
+        "url": "https://www.aemo.com.au/aemo/data/nem/priceanddemand/PRICE_AND_DEMAND_202609_NSW1.csv",
+        "file": "PRICE_AND_DEMAND_202609_NSW1.csv",
+        "sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0"
+      }
+    ],
+    "expected_hours": 24,
+    "missing_or_incomplete_hours": [],
+    "fallback_hours": 0,
+    "time_basis": "fixed AEST UTC+10; 5-minute period ends minus 5 minutes, hourly mean",
+    "input_provenance": {
+      "source": "Kshitij_ver2/data/generated/aemo_cache/PRICE_AND_DEMAND_202609_NSW1.csv",
+      "sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0",
+      "independently_verified": true,
+      "structural_validation": "8640 unique consecutive five-minute NSW1 observations covering September 2026; 288 observations for the generated day",
+      "official_download_result": "Verified: official browser download is byte-for-byte identical to the teammate cache; see validation/aemo_official_verification.json",
+      "official_source_url": "https://www.aemo.com.au/aemo/data/nem/priceanddemand/PRICE_AND_DEMAND_202609_NSW1.csv",
+      "verified_at_utc": "2026-10-22T12:35:15.581999+00:00",
+      "official_sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0"
+    }
+  },
+  "not_verified_here": [
+    "clean dependency installation",
+    "real broker MQTT delivery and pacing",
+    "browser marker updates and chart growth",
+    "map/session state preservation",
+    "genuine running-dashboard screenshots"
+  ],
+  "scope_note": "not_verified_here refers to this offline validator only; separate MQTT, installation and browser evidence is provided in the other validation files."
+}

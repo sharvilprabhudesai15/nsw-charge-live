@@ -1,0 +1,63 @@
+2026-10-30 19:33:33.349 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_empty_unknown_run_is_finite_and_isolated (test_dashboard_analytics.DashboardAnalyticsTests.test_empty_unknown_run_is_finite_and_isolated) ... ok
+test_hourly_means_carry_latest_station_price_without_future_or_change_count_bias (test_dashboard_analytics.DashboardAnalyticsTests.test_hourly_means_carry_latest_station_price_without_future_or_change_count_bias) ... ok
+test_single_price_chart_and_full_occupancy_colour_are_displayable (test_dashboard_analytics.DashboardAnalyticsTests.test_single_price_chart_and_full_occupancy_colour_are_displayable) ... ok
+test_station_price_range_uses_all_history_but_popup_points_are_bounded (test_dashboard_analytics.DashboardAnalyticsTests.test_station_price_range_uses_all_history_but_popup_points_are_bounded) ... ok
+test_station_session_lookup_keeps_older_history_outside_global_recent_list (test_dashboard_analytics.DashboardAnalyticsTests.test_station_session_lookup_keeps_older_history_outside_global_recent_list) ... ok
+test_cleanup_stops_only_owned_handles (test_demo_runtime.DemoRuntimeTests.test_cleanup_stops_only_owned_handles) ... ok
+test_invalid_ports_rejected (test_demo_runtime.DemoRuntimeTests.test_invalid_ports_rejected) ... ok
+test_occupied_and_excluded_ports_are_not_reused (test_demo_runtime.DemoRuntimeTests.test_occupied_and_excluded_ports_are_not_reused) ... ok
+test_wholesale_cache_does_not_gain_verified_origin (test_demo_runtime.DemoRuntimeTests.test_wholesale_cache_does_not_gain_verified_origin) ... ok
+test_naive_database_strings_are_utc (test_display_time.DisplayTimeTests.test_naive_database_strings_are_utc) ... ok
+test_popup_labels_use_local_day_and_time (test_display_time.DisplayTimeTests.test_popup_labels_use_local_day_and_time) ... ok
+test_selected_day_starts_at_midnight_nsw (test_display_time.DisplayTimeTests.test_selected_day_starts_at_midnight_nsw) ... ok
+test_summer_uses_eleven_hours_and_keeps_instant (test_display_time.DisplayTimeTests.test_summer_uses_eleven_hours_and_keeps_instant) ... ok
+test_live_prices_and_focus_commands_do_not_replace_map_iframe (test_live_map.LiveMapTests.test_live_prices_and_focus_commands_do_not_replace_map_iframe) ... ok
+test_popup_restore_does_not_auto_pan_and_column_resize_does_not_pan (test_live_map.LiveMapTests.test_popup_restore_does_not_auto_pan_and_column_resize_does_not_pan) ... ok
+test_unchanged_refresh_is_identical_and_repeated_focus_is_a_new_command (test_live_map.LiveMapTests.test_unchanged_refresh_is_identical_and_repeated_focus_is_a_new_command) ... ok
+test_map_prices_cover_all_locations_with_complete_source_sessions (test_network_demo.NetworkDemoTests.test_map_prices_cover_all_locations_with_complete_source_sessions) ... ok
+test_network_sample_is_repeatable_and_refuses_missing_source_prices (test_network_demo.NetworkDemoTests.test_network_sample_is_repeatable_and_refuses_missing_source_prices) ... ok
+test_automatic_selection_follows_arriving_activity (test_network_demo.StationSelectionTests.test_automatic_selection_follows_arriving_activity) ... ok
+test_explicit_station_is_kept_until_automatic_selection_is_reset (test_network_demo.StationSelectionTests.test_explicit_station_is_kept_until_automatic_selection_is_reset) ... ok
+test_coordinated_thread_access (test_pipeline.PipelineTests.test_coordinated_thread_access) ... ok
+test_dataset_hash_mismatch_rejected (test_pipeline.PipelineTests.test_dataset_hash_mismatch_rejected) ... ok
+test_delay_lower_bound_nonfinite_rejected (test_pipeline.PipelineTests.test_delay_lower_bound_nonfinite_rejected) ... ok
+test_duplicate_delivery_and_run_isolation (test_pipeline.PipelineTests.test_duplicate_delivery_and_run_isolation) ... ok
+test_end_before_start_and_late_meter_rebuild (test_pipeline.PipelineTests.test_end_before_start_and_late_meter_rebuild) ... ok
+test_equal_time_connector_release_precedes_start (test_pipeline.PipelineTests.test_equal_time_connector_release_precedes_start) ... ok
+test_full_mapping_order_price_suppression_and_meter_physics (test_pipeline.PipelineTests.test_full_mapping_order_price_suppression_and_meter_physics) ... ok
+test_initialisation_is_non_destructive (test_pipeline.PipelineTests.test_initialisation_is_non_destructive) ... ok
+test_invalid_unknown_retained_and_bad_payload_visible (test_pipeline.PipelineTests.test_invalid_unknown_retained_and_bad_payload_visible) ... ok
+test_late_prices_cannot_regress (test_pipeline.PipelineTests.test_late_prices_cannot_regress) ... ok
+test_latest_meter_wins (test_pipeline.PipelineTests.test_latest_meter_wins) ... ok
+test_nonfinite_and_connector_bounds_rejected (test_pipeline.PipelineTests.test_nonfinite_and_connector_bounds_rejected) ... ok
+test_session_lifecycle_totals_no_double_counting (test_pipeline.PipelineTests.test_session_lifecycle_totals_no_double_counting) ... ok
+test_source_identity_and_real_coordinates (test_pipeline.PipelineTests.test_source_identity_and_real_coordinates) ... ok
+test_station_marker_arrives_only_for_selected_run (test_pipeline.PipelineTests.test_station_marker_arrives_only_for_selected_run) ... ok
+test_station_popup_history_and_curve_are_run_scoped (test_pipeline.PipelineTests.test_station_popup_history_and_curve_are_run_scoped) ... ok
+test_utc_conversion_across_sydney_dst (test_pipeline.PipelineTests.test_utc_conversion_across_sydney_dst) ... ok
+test_local_mqtt_binds_explicit_loopback (test_runtime_errors.RuntimeErrorTests.test_local_mqtt_binds_explicit_loopback) ... ok
+test_unready_subscriber_has_actionable_error (test_runtime_errors.RuntimeErrorTests.test_unready_subscriber_has_actionable_error) ... ok
+test_unreceived_run_has_actionable_error (test_runtime_errors.RuntimeErrorTests.test_unreceived_run_has_actionable_error) ... ok
+test_existing_name_is_preserved (test_station_labels.StationLabelTests.test_existing_name_is_preserved) ... ok
+test_id_is_last_resort (test_station_labels.StationLabelTests.test_id_is_last_resort) ... ok
+test_missing_names_use_address (test_station_labels.StationLabelTests.test_missing_names_use_address) ... ok
+test_connector_curve_has_both_axes_units_and_nsw_date (test_station_popup.ConnectorAxesTests.test_connector_curve_has_both_axes_units_and_nsw_date) ... ok
+test_empty_and_single_meter_are_displayable_without_invented_points (test_station_popup.StationPopupTests.test_empty_and_single_meter_are_displayable_without_invented_points) ... ok
+test_popup_contains_station_history_current_state_and_actual_meter_curve (test_station_popup.StationPopupTests.test_popup_contains_station_history_current_state_and_actual_meter_curve) ... ok
+test_early_wakes_and_varying_ack_delays_cannot_shorten_publish_intervals (test_transport_and_generator.HighResolutionPacingTests.test_early_wakes_and_varying_ack_delays_cannot_shorten_publish_intervals) ... 6 events; at least 0.5s; run=clock-regression
+ok
+test_offline_wholesale_is_explicitly_labelled (test_transport_and_generator.TransportAndGeneratorTests.test_offline_wholesale_is_explicitly_labelled) ... ok
+test_real_monotonic_pacing_at_application_publish_calls_mock_transport (test_transport_and_generator.TransportAndGeneratorTests.test_real_monotonic_pacing_at_application_publish_calls_mock_transport) ... 3 events; at least 0.2s; run=mock-pacing
+ok
+test_wholesale_complete_hours_and_gap_rejection (test_transport_and_generator.TransportAndGeneratorTests.test_wholesale_complete_hours_and_gap_rejection) ... ok
+test_remote_targets_and_credentials_rejected (test_white_dashboard.WhiteDashboardTests.test_remote_targets_and_credentials_rejected) ... ok
+test_selected_run_is_encoded_and_no_saved_data_is_returned_on_failure (test_white_dashboard.WhiteDashboardTests.test_selected_run_is_encoded_and_no_saved_data_is_returned_on_failure) ... 127.0.0.1 - - [30/Oct/2026 19:33:38] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [30/Oct/2026 19:33:38] "GET /api/live?run_id=live+%26+%2F+run HTTP/1.1" 200 -
+127.0.0.1 - - [30/Oct/2026 19:33:38] "GET /api/live HTTP/1.1" 503 -
+ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 6.072s
+
+OK

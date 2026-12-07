@@ -1,0 +1,42 @@
+{
+  "status": "verified",
+  "verified_at_utc": "2026-10-22T12:35:15.581999+00:00",
+  "method": "Downloaded through the official AEMO historical-data browser interface, selecting NSW / 2026 / September; compared exact original bytes and SHA-256 with the existing cache",
+  "landing_page": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/data-nem/aggregated-data",
+  "official_download_url": "https://www.aemo.com.au/aemo/data/nem/priceanddemand/PRICE_AND_DEMAND_202609_NSW1.csv",
+  "downloaded_file": "PRICE_AND_DEMAND_202609_NSW1.csv",
+  "downloaded_bytes": 396276,
+  "official_sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0",
+  "packaged_cache_sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0",
+  "byte_for_byte_identical": true,
+  "month": "2026-09",
+  "region": "NSW1",
+  "rows": 8640,
+  "first_period_end": "2026-09-01T00:05:00",
+  "last_period_end": "2026-10-01T00:00:00",
+  "unique_consecutive_five_minute_intervals": true,
+  "required_day": "2026-09-15",
+  "required_day_intervals": 288,
+  "price_differences": 0,
+  "all_columns_identical": true,
+  "earlier_403": "Earlier automated requests were refused; the normal browser download subsequently succeeded. Earlier attempts remain in kshitij_cache_review.json as historical evidence.",
+  "january_file": "The user-provided PRICE_AND_DEMAND_202601_NSW1.csv covers January, with 8928 consecutive five-minute intervals; it was not substituted for September.",
+  "browser_evidence": "aemo_official_download.png",
+  "browser_evidence_sha256": "de1edbdd57d5477b46e3e3f6b3b660bbda43bc580c748e649c5b456ed3f95fe1",
+  "unchanged_generated_files": {
+    "prices_hourly.csv": "e1c33204a9d96ab1a0ebfd3d5d72d9ccae6ddfaaf967459b1ef965b6207f7636",
+    "excluded_records.csv": "98f0e69c91b9154e2d40892433d4c2674a6598103d5e12763c4b65588bd9024b",
+    "event_stream.jsonl": "2d2c7076546d8426c4b31d1ed32befff95dcd56c334a54fc2ceca68585a0cbdc",
+    "demo_events.jsonl": "4fafd0385fe372cd3ce51c0a55395fb5b1f61d01bcca2c539e3afb8d67cdea78",
+    "stations.csv": "17e4363a4550767170dc78e16d0f9546319197921d896b213e1f295fb187d70c",
+    "station_mapping.csv": "67cf39c058ddfcd43c80fb9ffe9a389957920b21590821df592e4af58a561794",
+    "stations_input.csv": "4856160a948b775ffce83217ca18d7856dc042fc3b80b5211806010df31e388c",
+    "station_source_records.csv": "8966bb7433ed471746ec20817f7a042bf36c92c553b79f676cd0e7057e569391",
+    "session_metering.csv": "2d214053cb0972e579f8a7fc6501ebcbb1e9df4b54b1d05f949909b81132b5cc",
+    "sessions.csv": "3298f8f52e26193c14cb16257fb2450af46c2a1e72f041eee1abe89bf493c494"
+  },
+  "unchanged_evidence_databases": {
+    "aemo_cache_mqtt.duckdb": "e560db505903fc3260b5555c2dbcb85a178e7cea8000bc0d00c2d1f567f9878d",
+    "aemo_cache_demo.duckdb": "3ce53083a71e98621cbfd58c970f3f3541c8051dab1dc099f13d4b01eec0fb87"
+  }
+}

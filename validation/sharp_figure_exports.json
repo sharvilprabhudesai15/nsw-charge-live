@@ -1,0 +1,13 @@
+{
+  "method": "Browser-rendered application popup HTML at CSS zoom 4, with unchanged original browser context; no raster upscaling",
+  "logical_widths_px": {
+    "sharp_popup.png": 520,
+    "sharp_curve.png": 540
+  },
+  "snapshot_sha256": {
+    "rubric_prefix42.json": "7123c60f8fcf7e372f87d33c29aa5d9b3a28cd9aa76c0ae42e0816d5f4bb4758",
+    "rubric_prefix43.json": "956ed1244b5bc2e05a6d79c210fad7d85dc22b840fed9e47bc9d06c39ddb5dd2"
+  },
+  "original_captures": "Unchanged; hashes remain in rubric_browser_validation.json",
+  "presentation_only": true
+}

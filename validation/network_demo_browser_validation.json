@@ -1,0 +1,29 @@
+{
+  "run_id": "network-1min",
+  "meter_every_minutes": 1,
+  "prefix_before": 687,
+  "before": {
+    "title": "NSW Charge live dashboard",
+    "mode": " Live MQTT replay",
+    "connection": "MQTT connected \u00b7 subscription ready \u00b7 fetched 3:35:19 pm AEDT \u00b7 refresh every 5 seconds",
+    "station": "441 Kiewa St, Albury NSW 2640, Australia",
+    "popup": "441 Kiewa St, Albury NSW 2640, Australia\n\n441 Kiewa St, Albury NSW 2640, Australia\nOperator: NRMA \u00b7 50 kW\n2 simulated connectors\nPlugs: CCS (Type 2); CHAdeMO\nSA4: Murray\n\nCurrent received state\n\n$0.61/kWh \u00b7 2/2 occupied\n\nConnector 1 \u00b7 BYD Dolphin\n\n45.7 kW \u00b7 12.55 kWh \u00b7 SoC 52.3%\n\nEnergy (kWh)\n13.6\n0.0\n08:20\n08:36\nEvent time (NSW)\n17 received meters \u00b7 energy (kWh)\nConnector 2 \u00b7 Hyundai Ioniq 5\n\n50.0 kW \u00b7 3.42 kWh \u00b7 SoC 41.9%\n\nEnergy (kWh)\n3.7\n0.0\n08:32\n08:36\nEvent time (NSW)\n5 received meters \u00b7 energy (kWh)\nStored history\n\n0 completed sessions \u00b7 0.00 kWh \u00b7 $0.00 simulated revenue\n\nTariff (AUD/kWh)\n0.7\n0.6\n00:00\n08:00\nEvent time (NSW)\n5 price events \u00b7 AUD/kWh",
+    "metrics": "Active sessions\n3\nLatest received state\nCompleted sessions\n7\nUnique session ends\nCompleted energy\n182.18\nkWh \u00b7 excludes active energy\nSimulated revenue\n$128.59\nAUD \u00b7 completed sessions\nUnique events\n687\n687 delivery records",
+    "timezone": "Australia/Sydney"
+  },
+  "final": {
+    "title": "NSW Charge live dashboard",
+    "mode": " Live MQTT replay",
+    "connection": "MQTT connected \u00b7 subscription ready \u00b7 fetched 3:36:22 pm AEDT \u00b7 refresh every 5 seconds",
+    "station": "441 Kiewa St, Albury NSW 2640, Australia",
+    "popup": "441 Kiewa St, Albury NSW 2640, Australia\n\n441 Kiewa St, Albury NSW 2640, Australia\nOperator: NRMA \u00b7 50 kW\n2 simulated connectors\nPlugs: CCS (Type 2); CHAdeMO\nSA4: Murray\n\nCurrent received state\n\n$0.60/kWh \u00b7 0/2 occupied\n\nNo active session at this replay state.\n\nStored history\n\n2 completed sessions \u00b7 55.78 kWh \u00b7 $34.03 simulated revenue\n\nTariff (AUD/kWh)\n0.7\n0.6\n00:00\n09:00\nEvent time (NSW)\n6 price events \u00b7 AUD/kWh",
+    "metrics": "Active sessions\n0\nLatest received state\nCompleted sessions\n24\nUnique session ends\nCompleted energy\n648.81\nkWh \u00b7 excludes active energy\nSimulated revenue\n$411.47\nAUD \u00b7 completed sessions\nUnique events\n1,257\n1,257 delivery records",
+    "timezone": "Australia/Sydney"
+  },
+  "fresh_screenshot_sha256": {
+    "report/rubric_popup_early.png": "a63e2ddf7885989bc2fc1b0d877340c966dce44fd6885d439353dae5948d7952",
+    "report/rubric_popup_late.png": "26e3545f96e51f2737dfdf69fb5062067abecf836e32ec322d741772e147fb41",
+    "report/network_live_paused.png": "b22c5824470350c48e8ecc8c2b9b7e55da77c0e1121d79defa9ec3175debb03d",
+    "report/website_overview.png": "94f269c66d6a787368d89d813447e811bc85226308eac91e9b9cf6f1cf013927"
+  }
+}

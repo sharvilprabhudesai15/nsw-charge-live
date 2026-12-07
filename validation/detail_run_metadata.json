@@ -1,0 +1,12 @@
+{
+  "run_id": "rubric-capture-01",
+  "events": 464,
+  "prefix": 153,
+  "run_dir": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/outputs/runs/20261030_043623_403597",
+  "event_counts": {
+    "session_end": 14,
+    "session_start": 14,
+    "meter": 426,
+    "price_update": 10
+  }
+}

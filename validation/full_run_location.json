@@ -1,0 +1,12 @@
+{
+  "dashboard": "http://127.0.0.1:63461",
+  "run_dir": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/outputs/runs/20261030_043033_131171",
+  "database": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/outputs/runs/20261030_043033_131171/ev_streaming.duckdb",
+  "demo": {
+    "mode": "full",
+    "events": 137031,
+    "source_sha256": "5793e9f0dbd4aa6a890b7ff6adf96b8c5ebe61b6310c1ea8d4ed151217195397"
+  },
+  "api_url": "http://127.0.0.1:63460",
+  "run_id": "mqtt-full-20260915"
+}

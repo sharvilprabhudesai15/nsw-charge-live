@@ -1,0 +1,18 @@
+{
+  "requested_meter_interval_minutes": 1,
+  "meter_readings": 124603,
+  "total_events": 137031,
+  "sessions": 4064,
+  "source_files_unchanged": [
+    "data/source/ev_chargers.duckdb",
+    "vendor/generate_dataset_original.py"
+  ],
+  "display_timezone": "Australia/Sydney",
+  "storage_timezone": "UTC",
+  "test_count": 52,
+  "full_mqtt_status": "passed",
+  "publication_clock": "time.perf_counter_ns",
+  "publisher_sha256": "37a0376c8947a0ffb9b5547a17c827aa980c61fd6aaba9ec22749dd85087e5ac",
+  "full_mqtt_events": 137031,
+  "full_mqtt_duration_minutes": 242.6961897958333
+}

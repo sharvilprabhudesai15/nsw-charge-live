@@ -1,0 +1,120 @@
+{
+  "total_pages": 14,
+  "title_pages": 1,
+  "main_pages": 6,
+  "appendix_pages": 7,
+  "contribution_words": 61,
+  "genuine_screenshot_present": true,
+  "figure_method": "Sharp received-data figures, code-based schematics and genuine browser captures/crops; native text tables",
+  "figures": [
+    {
+      "path": "sharp_popup.png",
+      "sha256": "513ad193b73ffbdf66a5322f290c5ba849d6a4c9bc1be2fb92cc5eadabb0e604",
+      "display_crop": {
+        "width": [
+          "450"
+        ]
+      }
+    },
+    {
+      "path": "received_price_analytics.png",
+      "sha256": "36a7ce94fcf9b4b96d8532cddf6d6c8b630c3e77c8e4c68c3c13137371daeae0",
+      "display_crop": {
+        "width": [
+          "450"
+        ]
+      }
+    },
+    {
+      "path": "appendix_architecture.png",
+      "sha256": "8f505de9c654db907700bd5211eb8b96064c6283c16cbc4ff47f0449cafbb807",
+      "display_crop": {
+        "width": [
+          "490"
+        ]
+      }
+    },
+    {
+      "path": "appendix_lifecycle.png",
+      "sha256": "e84199bb650e5e5f1244c606d1b5cd18a228b62c7d1f481cc79fa1b2f7109f2b",
+      "display_crop": {
+        "width": [
+          "490"
+        ]
+      }
+    },
+    {
+      "path": "appendix_map_crop.png",
+      "sha256": "bf8650ff69d5f8a18a5d7e8845db331517eb655040110682739e09e888d5c358",
+      "display_crop": {
+        "width": [
+          "390"
+        ],
+        "align": [
+          "center"
+        ]
+      }
+    },
+    {
+      "path": "appendix_connector.png",
+      "sha256": "532c25dfb069e25cdf23cfd22a6669c8b1590c73b1465a2f20e1b1fc727ed174",
+      "display_crop": {
+        "width": [
+          "270"
+        ],
+        "align": [
+          "center"
+        ]
+      }
+    },
+    {
+      "path": "additional_regions_stations.png",
+      "sha256": "6d0455509169296a57fa9b6e11b29563bdbd5ee7aa25120cad0c0b12163e1af6",
+      "display_crop": {
+        "width": [
+          "490"
+        ]
+      }
+    },
+    {
+      "path": "additional_power_battery.png",
+      "sha256": "7de52f40b502477a7e43458af69ee58e5f09d0425f83d0f682ae7b243d9dc2f1",
+      "display_crop": {
+        "width": [
+          "490"
+        ]
+      }
+    },
+    {
+      "path": "additional_durations.png",
+      "sha256": "e911b306a20022f08a2e00f6e511818c76a46ba6ebf5e09b08db93637824f5d8",
+      "display_crop": {
+        "width": [
+          "490"
+        ]
+      }
+    },
+    {
+      "path": "additional_events_delivery.png",
+      "sha256": "9067d441c34a4642b409f0fb0864d572b83fd08ff44ce1f3a0dce11a8bcd858d",
+      "display_crop": {
+        "width": [
+          "490"
+        ]
+      }
+    },
+    {
+      "path": "website_overview.png",
+      "sha256": "94f269c66d6a787368d89d813447e811bc85226308eac91e9b9cf6f1cf013927",
+      "display_crop": {
+        "width": [
+          "420"
+        ],
+        "align": [
+          "center"
+        ]
+      }
+    }
+  ],
+  "visual_inspection": "passed: final changed pages 4 and 9 inspected; other pages pixel-identical to reviewed render"
+}

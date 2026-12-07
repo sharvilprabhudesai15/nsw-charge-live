@@ -1,0 +1,150 @@
+Criteria	Ratings	Points
+Data Generation
+
+Excellent
+Synthetic price and charging-session data generated for enough EV chargers from Assignment 1 to cover at least 10,000 hourly prices (based on recent AEMO dynamic wholesale electricity pricing data) and about 4,000 charging events with corresponding metering data. Time-series data well structured, input data and parameters used for generation, and attributes are clearly justified.
+10 pts
+
+Good
+Synthetic price and/or charging-session data generated for at least all DC chargers from Assignment 1 and/or with minor inconsistencies.
+5 pts
+
+Satisfactory
+Basic price or charging-session data generated for some EV chargers with limited realism or coverage.
+2.5 pts
+
+No Evidence
+No synthetic data generation
+0 pts
+/10 pts
+MQTT Publishing
+
+Excellent
+Generated pricing, charging-session and meter events correctly published via MQTT. Message/event and topic design is sensible, consistent, and supports subsequent tasks. Only new pricing events with actual changes from previous price published. Event publication with at least 0.1s delay. Fully reliable publishing.
+15 pts
+
+Good
+Most events published correctly with minor timing, no event de-duplication, or minor limitations.
+10 pts
+
+Satisfactory
+Basic event publishing implemented, but not all event types published and/or one clear limitation.
+5 pts
+
+Limited
+Significant publishing issues or inconsistent topic/message design.
+2.5 pts
+
+No Evidence
+No MQTT publishing implementation or publishing fails.
+0 pts
+/15 pts
+MQTT Data Subscription
+
+Excellent
+Data was correctly subscribed via MQTT broker, and correctly decoded;
+subscribed data is integrated correctly with Assignment 1 in same schema and with correctly matching EV chargers.
+10 pts
+
+Good
+Data was correctly subscribed, but with minor limitations or decoding mistakes.
+some incomplete integration is done of subscribed data with Assignment 1 data in same schema.
+5 pts
+
+Satisfactory
+Basic event stream subscription implemented.
+2.5 pts
+
+No Evidence
+Data was not correctly subscribed
+0 pts
+/10 pts
+Dashboard and Dynamic Visualisation
+
+Excellent
+Fully dynamic, interactive map/dashboard clearly and correctly displays charger locations and dynamically updates at least one dynamically updated attribute data.  Dashboard effectively communicates charger activity and stream data. Fully working details pop-up on marker click, displaying charger details including one current-state metric and one historical metric derived from the stored events; details pop-up includes a live-updated visualisation (e.g. line curve) of a current charging-session’s progress.
+20 pts
+
+Good
+Dashboard functional with good visualisation of incoming events and fully dynamic rendering map but potentially some delays in updates. Minor limitations or minor issues in interactive markers for chargers, detail pop-ups, or when displaying one current-state metric and one historical metric derived from the stored events.
+15 pts
+
+Satisfactory
+Basic stream visualisation implemented. Fully working or minor issues in interactive markers with displaying dynamically updated attribute and detailed pop-ups. 
+Dashboard displaying some event-related metric.
+10 pts
+
+Limited
+Minimal visualisation that lacks interactivity or updates poorly.
+5 pts
+
+No Evidence
+No visualisation.
+0 pts
+/20 pts
+Event Storage and Data Integration
+
+Excellent
+MQTT events stored in DuckDB database using a well design schema that extends on the schema used in Assignment 1; event tables, such as charging-events, correctly linked to the Assignment 1 charger data with appropriate attributes; physical design optimised for queries needed by dashboard; complete documentation of the database schema extensions and design decisions.
+20 pts
+
+Good
+Extended DuckDB database with stored MQTT event largely complete with minor schema or integration issues; at least one event table linked to the Assignment 1 charger data; some documentation of the database schema extensions and design decisions.
+15 pts
+
+Satisfactory
+Event storage implemented but limited integration or querying support; limited documentation of the database schema extension.
+10 pts
+
+Limited
+Incomplete storage or poor schema design.
+5 pts
+
+No Evidence
+No meaningful event storage.
+0 pts
+/20 pts
+Report Structure & Quality
+
+Excellent
+Report is clearly written, professionally structured, and comprehensively covers all required tasks. All suggested topics are covered, and message publication/subscription, event storage, data integration, and dashboard design are clearly explained
+15 pts
+
+Good
+Good report with minor omissions or clarity issues.
+10 pts
+
+Satisfactory
+Report lacks detail and/or clarity, misses key topics, or is poorly structured.
+5 pts
+
+Limited
+Report incomplete or difficult to follow.
+2.5 pts
+
+No Evidence
+No report submitted.
+0 pts
+/15 pts
+Code Quality & Documentation
+
+Excellent
+Project is logically organised. README.md and requirements.txt are complete and accurate; Python code is well-organized, clean, modular; includes comments.
+10 pts
+
+Good
+Code mostly clean with minor issues; comments included
+7.5 pts
+
+Satisfactory
+Some working code; limited documentation
+5 pts
+
+Limited
+Significant coding, code documentation or project organisation deficiencies.
+2.5 pts
+
+No Evidence
+Poorly structured or undocumented code
+0 pts
+/10 pts

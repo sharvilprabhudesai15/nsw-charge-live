@@ -1,0 +1,14 @@
+{
+  "source": "Actual subscriber API snapshots from 1,257-event network-1min MQTT run",
+  "station": "27 Dalton St, Parkes NSW 2870, Australia",
+  "price_events": 6,
+  "hourly_rows": 19,
+  "price_scope": "Wholesale values only at received price update timestamps; no missing wholesale hours are interpolated.",
+  "hourly_scope": "Latest received station prices carried forward to each hour start; mean excludes unknown prices.",
+  "display_timezone": "Australia/Sydney",
+  "storage_timezone": "UTC",
+  "path": "received_price_analytics.png",
+  "sha256": "36a7ce94fcf9b4b96d8532cddf6d6c8b630c3e77c8e4c68c3c13137371daeae0",
+  "dpi": 400,
+  "effective_dpi_at_450pt": 480
+}

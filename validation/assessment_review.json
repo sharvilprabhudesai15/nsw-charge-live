@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "reviewed_pdf_pages": 6,
+  "audited_zip_sha256": "8ba4507738e604df057b4494d7a6453bef590c26ca93f9e6bb6a4955dbe52b4c",
+  "previous_delivered_zip_sha256": "df525244f4512796a6325ff61f3e5f1533dcae98be648a8e6f381b171c5786b8",
+  "test_count": 54,
+  "fixes": [
+    "Wait for unique events and raw deliveries before validation",
+    "Explicit delivery backlog timeout counts",
+    "Pace rapid publisher restarts using the preceding performance-counter log",
+    "Remove contents page from current shared report",
+    "Convert contributions table to short paragraph"
+  ],
+  "full_replay": "previous verified 137031-event evidence remains valid; no new full replay claimed",
+  "native_windows_retest": false
+}

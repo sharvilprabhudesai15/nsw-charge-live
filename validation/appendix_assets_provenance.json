@@ -1,0 +1,21 @@
+{
+  "method": "400 dpi code-based schematics; genuine map screenshot cropped to its map bounds without resampling or altered values; popup HTML rendered at CSS zoom 4 from the verified received snapshot, with its scrolling bound removed for printing and the separate price panel omitted from this connector-focused figure.",
+  "source_snapshots": {
+    "colour_demo_snapshot.json": "ce42a9f60c51d597d2661359172f293a8450958c37faf14edaa9a2b37a7787b0",
+    "connector_demo_snapshot.json": "ce42a9f60c51d597d2661359172f293a8450958c37faf14edaa9a2b37a7787b0"
+  },
+  "schematics": [
+    "appendix_architecture.png",
+    "appendix_lifecycle.png"
+  ],
+  "map_screenshot": "appendix_colour_map.png",
+  "map_crop": {
+    "path": "appendix_map_crop.png",
+    "method": "Fresh browser screenshot of the map element",
+    "resampled": false
+  },
+  "map_event_prefix": 687,
+  "connector_event_prefix": 687,
+  "run_id": "network-1min",
+  "presentation_only": true
+}

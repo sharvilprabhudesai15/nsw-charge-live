@@ -1,0 +1,21 @@
+{
+  "original_archive_sha256": "659cd10fc6df520c31e07babd7b30c0e9b9783e3faed9e1b0ec175d4a400da82",
+  "comparisons": {
+    "data/generated/prices_hourly.csv": {
+      "unchanged": true,
+      "sha256": "e1c33204a9d96ab1a0ebfd3d5d72d9ccae6ddfaaf967459b1ef965b6207f7636"
+    },
+    "data/generated/sessions.csv": {
+      "unchanged": true,
+      "sha256": "3298f8f52e26193c14cb16257fb2450af46c2a1e72f041eee1abe89bf493c494"
+    },
+    "data/source/ev_chargers.duckdb": {
+      "unchanged": true,
+      "sha256": "10f2d296c71d7bbb74a61bc3e24e420a6a429f4cfbf0c452931b0255838ef830"
+    },
+    "vendor/generate_dataset_original.py": {
+      "unchanged": true,
+      "sha256": "5db5579ff135b8d137dde2b44d630747e8be2351b3560614a6444f88c6a39167"
+    }
+  }
+}

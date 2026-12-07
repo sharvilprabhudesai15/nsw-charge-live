@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "database": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/database/full_mqtt_1min.duckdb",
+  "metrics": {
+    "active_sessions": 0,
+    "completed_sessions": 4064,
+    "completed_energy_kwh": 102641.13000000003,
+    "simulated_revenue_aud": 69570.23,
+    "mean_charging_minutes": 30.660187007874015,
+    "mean_connected_minutes": 33.659920439632536,
+    "unique_events": 137031,
+    "deliveries": 137031,
+    "invalid_deliveries": 0,
+    "last_event_ts": "2026-09-15 15:10:07+00:00",
+    "last_receipt_ts": "2026-10-30 08:33:17.426146+00:00",
+    "average_current_price": 0.6745813953488372,
+    "reporting_stations": 430,
+    "occupied_connectors": 0,
+    "reporting_connectors": 1644,
+    "in_progress_energy_kwh": 0
+  },
+  "events": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/outputs/runs/20261030_043033_131171/full_events.jsonl"
+}

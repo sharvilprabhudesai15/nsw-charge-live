@@ -1,0 +1,14 @@
+{
+  "ev_streaming.duckdb": {
+    "station_count": 430,
+    "literal_nan_fields": 0
+  },
+  "aemo_cache_demo.duckdb": {
+    "station_count": 430,
+    "literal_nan_fields": 0
+  },
+  "aemo_cache_mqtt.duckdb": {
+    "station_count": 430,
+    "literal_nan_fields": 0
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "hourly": [
+    {
+      "hour": "2026-09-14 14:00:00+00:00",
+      "avg_price": 0.73,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-14 15:00:00+00:00",
+      "avg_price": 0.72,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-14 16:00:00+00:00",
+      "avg_price": 0.72,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-14 17:00:00+00:00",
+      "avg_price": 0.73,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-14 18:00:00+00:00",
+      "avg_price": 0.73,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-14 19:00:00+00:00",
+      "avg_price": 0.73,
+      "priced_stations": 1,
+      "session_starts": 1
+    },
+    {
+      "hour": "2026-09-14 20:00:00+00:00",
+      "avg_price": 0.73,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-14 21:00:00+00:00",
+      "avg_price": 0.67,
+      "priced_stations": 1,
+      "session_starts": 2
+    },
+    {
+      "hour": "2026-09-14 22:00:00+00:00",
+      "avg_price": 0.66,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-14 23:00:00+00:00",
+      "avg_price": 0.65,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-15 00:00:00+00:00",
+      "avg_price": 0.65,
+      "priced_stations": 1,
+      "session_starts": 1
+    },
+    {
+      "hour": "2026-09-15 01:00:00+00:00",
+      "avg_price": 0.65,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-15 02:00:00+00:00",
+      "avg_price": 0.65,
+      "priced_stations": 1,
+      "session_starts": 1
+    },
+    {
+      "hour": "2026-09-15 03:00:00+00:00",
+      "avg_price": 0.65,
+      "priced_stations": 1,
+      "session_starts": 1
+    },
+    {
+      "hour": "2026-09-15 04:00:00+00:00",
+      "avg_price": 0.65,
+      "priced_stations": 1,
+      "session_starts": 2
+    },
+    {
+      "hour": "2026-09-15 05:00:00+00:00",
+      "avg_price": 0.66,
+      "priced_stations": 1,
+      "session_starts": 1
+    },
+    {
+      "hour": "2026-09-15 06:00:00+00:00",
+      "avg_price": 0.81,
+      "priced_stations": 1,
+      "session_starts": 2
+    },
+    {
+      "hour": "2026-09-15 07:00:00+00:00",
+      "avg_price": 0.83,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-15 08:00:00+00:00",
+      "avg_price": 0.83,
+      "priced_stations": 1,
+      "session_starts": 2
+    },
+    {
+      "hour": "2026-09-15 09:00:00+00:00",
+      "avg_price": 0.83,
+      "priced_stations": 1,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-15 10:00:00+00:00",
+      "avg_price": 0.83,
+      "priced_stations": 1,
+      "session_starts": 1
+    },
+    {
+      "hour": "2026-09-15 11:00:00+00:00",
+      "avg_price": 0.73,
+      "priced_stations": 1,
+      "session_starts": 0
+    }
+  ],
+  "top_stations": [
+    {
+      "station_id": "loc_36aa62d0a0702b525702",
+      "station_name": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488",
+      "station_address": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488",
+      "completed_sessions": 14,
+      "energy_kwh": 467.81,
+      "simulated_revenue_aud": 339.82000000000005,
+      "mean_charging_minutes": 30.428571428571427,
+      "mean_connected_minutes": 34.69761904761905
+    }
+  ],
+  "deliveries": [
+    {
+      "received_at": "2026-10-30 04:38:05.254653+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/session_end",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:05.149528+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:05.046540+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/price_update",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.943340+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.838206+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.734974+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.632779+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.529533+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.427121+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.321969+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.220784+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.115734+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:04.010547+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.905429+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.802154+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.698936+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.593820+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.490879+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.387417+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.282301+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.181956+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:03.076875+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.973686+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.870074+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.767002+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.661971+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.558448+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.454568+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.349458+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 04:38:02.245660+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043623_403597/meter",
+      "status": "duplicate",
+      "error": null
+    }
+  ]
+}

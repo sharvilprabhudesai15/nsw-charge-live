@@ -1,0 +1,10 @@
+{
+  "source": "Kshitij_ver2/data/generated/aemo_cache/PRICE_AND_DEMAND_202609_NSW1.csv",
+  "sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0",
+  "independently_verified": true,
+  "structural_validation": "8640 unique consecutive five-minute NSW1 observations covering September 2026; 288 observations for the generated day",
+  "official_download_result": "Verified: official browser download is byte-for-byte identical to the teammate cache; see validation/aemo_official_verification.json",
+  "official_source_url": "https://www.aemo.com.au/aemo/data/nem/priceanddemand/PRICE_AND_DEMAND_202609_NSW1.csv",
+  "verified_at_utc": "2026-10-22T12:35:15.581999+00:00",
+  "official_sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0"
+}

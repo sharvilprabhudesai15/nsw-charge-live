@@ -1,0 +1,12 @@
+{
+  "run_id": "network-1min",
+  "events": 1257,
+  "prefix": 687,
+  "run_dir": "/Users/sharvilprabhudesai/Downloads/DATA ENGINEERING ASSIGNMENT 2/output/one_minute_revision/project/TUT01-AssignmentGroup-04_Assignment2_Best_Version/outputs/runs/20261030_043405_067955",
+  "event_counts": {
+    "session_end": 24,
+    "session_start": 24,
+    "meter": 718,
+    "price_update": 491
+  }
+}

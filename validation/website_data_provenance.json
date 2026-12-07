@@ -1,0 +1,34 @@
+{
+  "source_hashes": {
+    "connector_demo_snapshot.json": "ce42a9f60c51d597d2661359172f293a8450958c37faf14edaa9a2b37a7787b0",
+    "combined_snapshot.json": "b3f9654d5ff22d0477dc63df5ae483b41cd89780c4c76b27655d288fa80805f2",
+    "combined_analytics.json": "6b9264bf7a60409ac84e9ad2ede338b0b3e8ad2bce940e4d4059f084ced6ec87"
+  },
+  "website_data_sha256": "a204e0709666d4aacbff1517a9fecc0754377c67ce2dd7a104009c31884feb6c",
+  "datasets": [
+    {
+      "key": "paused",
+      "run_id": "network-1min",
+      "transport": "mqtt",
+      "events": 687
+    },
+    {
+      "key": "network",
+      "run_id": "network-1min",
+      "transport": "mqtt",
+      "events": 1257
+    },
+    {
+      "key": "offline",
+      "run_id": "offline-cache-20260915",
+      "transport": "offline",
+      "events": 137031
+    },
+    {
+      "key": "detail",
+      "run_id": "rubric-capture-01",
+      "transport": "mqtt",
+      "events": 464
+    }
+  ]
+}

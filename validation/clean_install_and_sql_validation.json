@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "python": "3.13.9",
+  "duckdb": "1.5.5",
+  "platform": "Darwin",
+  "clean_requirements_install": "passed",
+  "unit_tests": 52,
+  "unit_tests_passed": true,
+  "rebuilt_database_readable": true,
+  "sql_examples": [
+    {
+      "sql": "SELECT * FROM replay_run ORDER BY created_at DESC",
+      "rows": 1
+    },
+    {
+      "sql": "SELECT * FROM active_session WHERE run_id='offline-cache-20260915'",
+      "rows": 0
+    },
+    {
+      "sql": "SELECT * FROM connector_occupancy WHERE run_id='offline-cache-20260915'",
+      "rows": 0
+    },
+    {
+      "sql": "SELECT * FROM price_state WHERE run_id='offline-cache-20260915'",
+      "rows": 430
+    },
+    {
+      "sql": "SELECT count(*) completed_sessions,sum(energy_kwh) completed_energy_kwh,\n sum(cost_aud) simulated_revenue_aud,avg(charge_minutes) charging_minutes,\n avg(connected_minutes) connected_minutes FROM session_history WHERE run_id='offline-cache-20260915'",
+      "rows": 1
+    },
+    {
+      "sql": "SELECT * FROM usage_by_sa4 WHERE run_id='offline-cache-20260915'",
+      "rows": 28
+    },
+    {
+      "sql": "SELECT c.station_id,c.station_name,count(*) completed_sessions,sum(h.energy_kwh) energy_kwh,\n sum(h.cost_aud) simulated_revenue_aud FROM session_history h JOIN charger_master c USING(station_id)\n WHERE run_id='offline-cache-20260915' GROUP BY ALL ORDER BY energy_kwh DESC",
+      "rows": 429
+    },
+    {
+      "sql": "SELECT status,count(*) FROM received_delivery GROUP BY status",
+      "rows": 1
+    },
+    {
+      "sql": "SELECT received_at,topic,error,raw_payload FROM received_delivery WHERE status='invalid' ORDER BY received_at DESC LIMIT 20",
+      "rows": 0
+    }
+  ],
+  "empty_active_and_invalid_results_expected": true
+}

@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "run_id": "mqtt-full-20260915",
+  "meter_every_minutes": 1,
+  "transport": "real local Mosquitto, QoS 1, retain=False",
+  "publication_clock": "time.perf_counter_ns",
+  "source_sha256": "5793e9f0dbd4aa6a890b7ff6adf96b8c5ebe61b6310c1ea8d4ed151217195397",
+  "published_events": 137031,
+  "unique_stored_events": 137031,
+  "deliveries": 137031,
+  "invalid_deliveries": 0,
+  "duplicate_deliveries": 0,
+  "event_ids_only_in_offline": 0,
+  "event_ids_only_in_mqtt": 0,
+  "completed_sessions_energy_revenue": {
+    "offline": [
+      4064,
+      102641.13,
+      69570.23
+    ],
+    "mqtt": [
+      4064,
+      102641.13,
+      69570.23
+    ]
+  },
+  "minimum_observed_publish_interval": 0.100126,
+  "duration_seconds": 14561.77138775,
+  "duration_minutes": 242.6961897958333,
+  "published_between_utc": [
+    "2026-10-30T04:30:35.603083+00:00",
+    "2026-10-30T08:33:17.425668+00:00"
+  ],
+  "publish_to_receipt_latency_ms": {
+    "median": 0.636,
+    "max": 375.282
+  },
+  "latency_scope": "Publisher wall-clock timestamp to subscriber receipt timestamp, not database commit latency",
+  "event_counts": {
+    "session_start": 4064,
+    "session_end": 4064,
+    "meter": 124603,
+    "price_update": 4300
+  },
+  "integrated_runs": {
+    "mqtt-full-20260915": 137031,
+    "rubric-capture-01": 464,
+    "offline-cache-20260915": 137031,
+    "network-1min": 1257
+  }
+}

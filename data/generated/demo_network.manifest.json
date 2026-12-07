@@ -1,0 +1,32 @@
+{
+  "mode": "network",
+  "map_stations": 430,
+  "activity_stations": 12,
+  "activity_station_ids": [
+    "loc_5f17518bfd10b5847556",
+    "loc_5dd8615e0767ddaf0c14",
+    "loc_33a5bf44382b588033d6",
+    "loc_2b6e2727320fa4aa410f",
+    "loc_a208e210af8307c18114",
+    "loc_b8112749faa6cdf3ddba",
+    "loc_f5de9e927af5dc20e60c",
+    "loc_a7d248d4b07524d40a6e",
+    "loc_a30a1a9160a59e2f498d",
+    "loc_d2cdf6bab6d84e22dd98",
+    "loc_3c98e119aee813e5ba0b",
+    "loc_61f30d35048d9c00fd92"
+  ],
+  "completed_sessions": 24,
+  "events": 1257,
+  "types": {
+    "price_update": 491,
+    "session_start": 24,
+    "meter": 718,
+    "session_end": 24
+  },
+  "minimum_seconds": 125.6,
+  "recommended_demo_delay": 0.1,
+  "source_sha256": "5793e9f0dbd4aa6a890b7ff6adf96b8c5ebe61b6310c1ea8d4ed151217195397",
+  "sha256": "4075e3eb3a024d294ac19b828daef3aeba08230c804966f6e3afdb0a0af02d4d",
+  "scope": "All locations receive an initial price; complete charging activity is sampled at geographically spread stations. Other locations have price state only. Full-day activity remains in event_stream.jsonl."
+}

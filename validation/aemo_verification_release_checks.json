@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "official_csv_matches_cache": true,
+  "strict_verified_source_loader_hours": 24,
+  "synthetic_fallback_hours": 0,
+  "generated_csv_and_event_hashes_unchanged": true,
+  "evidence_database_hashes_unchanged": true,
+  "retained_database_event_counts": [
+    [
+      "offline-cache-20260915",
+      35727
+    ],
+    [
+      "rubric-capture-01",
+      119
+    ]
+  ],
+  "mqtt_sessions_energy_revenue": [
+    14,
+    467.81,
+    339.82
+  ],
+  "scope": "Provenance and documentation update; pipeline source and generated data unchanged. Existing 32 pipeline tests retained; no new full MQTT replay claimed.",
+  "subsequent_network_demo_update": "Four additional checks pass (36 total); runtime, station selection and notebook default updated. Original canonical events, official cache and report-detail data remain unchanged."
+}

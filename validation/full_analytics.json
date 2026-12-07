@@ -1,0 +1,444 @@
+{
+  "hourly": [
+    {
+      "hour": "2026-09-14 14:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 29
+    },
+    {
+      "hour": "2026-09-14 15:00:00+00:00",
+      "avg_price": 0.6645813953488371,
+      "priced_stations": 430,
+      "session_starts": 13
+    },
+    {
+      "hour": "2026-09-14 16:00:00+00:00",
+      "avg_price": 0.6645813953488371,
+      "priced_stations": 430,
+      "session_starts": 17
+    },
+    {
+      "hour": "2026-09-14 17:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 14
+    },
+    {
+      "hour": "2026-09-14 18:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 13
+    },
+    {
+      "hour": "2026-09-14 19:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 31
+    },
+    {
+      "hour": "2026-09-14 20:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 70
+    },
+    {
+      "hour": "2026-09-14 21:00:00+00:00",
+      "avg_price": 0.6145813953488374,
+      "priced_stations": 430,
+      "session_starts": 147
+    },
+    {
+      "hour": "2026-09-14 22:00:00+00:00",
+      "avg_price": 0.6045813953488371,
+      "priced_stations": 430,
+      "session_starts": 231
+    },
+    {
+      "hour": "2026-09-14 23:00:00+00:00",
+      "avg_price": 0.5945813953488371,
+      "priced_stations": 430,
+      "session_starts": 272
+    },
+    {
+      "hour": "2026-09-15 00:00:00+00:00",
+      "avg_price": 0.5945813953488371,
+      "priced_stations": 430,
+      "session_starts": 298
+    },
+    {
+      "hour": "2026-09-15 01:00:00+00:00",
+      "avg_price": 0.5945813953488371,
+      "priced_stations": 430,
+      "session_starts": 297
+    },
+    {
+      "hour": "2026-09-15 02:00:00+00:00",
+      "avg_price": 0.5945813953488371,
+      "priced_stations": 430,
+      "session_starts": 319
+    },
+    {
+      "hour": "2026-09-15 03:00:00+00:00",
+      "avg_price": 0.5945813953488371,
+      "priced_stations": 430,
+      "session_starts": 289
+    },
+    {
+      "hour": "2026-09-15 04:00:00+00:00",
+      "avg_price": 0.5945813953488371,
+      "priced_stations": 430,
+      "session_starts": 314
+    },
+    {
+      "hour": "2026-09-15 05:00:00+00:00",
+      "avg_price": 0.6045813953488371,
+      "priced_stations": 430,
+      "session_starts": 307
+    },
+    {
+      "hour": "2026-09-15 06:00:00+00:00",
+      "avg_price": 0.7545813953488374,
+      "priced_stations": 430,
+      "session_starts": 219
+    },
+    {
+      "hour": "2026-09-15 07:00:00+00:00",
+      "avg_price": 0.7745813953488371,
+      "priced_stations": 430,
+      "session_starts": 224
+    },
+    {
+      "hour": "2026-09-15 08:00:00+00:00",
+      "avg_price": 0.7745813953488371,
+      "priced_stations": 430,
+      "session_starts": 280
+    },
+    {
+      "hour": "2026-09-15 09:00:00+00:00",
+      "avg_price": 0.7745813953488371,
+      "priced_stations": 430,
+      "session_starts": 212
+    },
+    {
+      "hour": "2026-09-15 10:00:00+00:00",
+      "avg_price": 0.7745813953488371,
+      "priced_stations": 430,
+      "session_starts": 205
+    },
+    {
+      "hour": "2026-09-15 11:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 149
+    },
+    {
+      "hour": "2026-09-15 12:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 75
+    },
+    {
+      "hour": "2026-09-15 13:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 39
+    },
+    {
+      "hour": "2026-09-15 14:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 0
+    },
+    {
+      "hour": "2026-09-15 15:00:00+00:00",
+      "avg_price": 0.6745813953488371,
+      "priced_stations": 430,
+      "session_starts": 0
+    }
+  ],
+  "top_stations": [
+    {
+      "station_id": "loc_ae003810fa7d895a2226",
+      "station_name": "Cnr Herring Rd & Waterloo Rd, Sydney, 2113",
+      "station_address": "Cnr Herring Rd & Waterloo Rd, Sydney, 2113",
+      "completed_sessions": 64,
+      "energy_kwh": 1634.79,
+      "simulated_revenue_aud": 1212.46,
+      "mean_charging_minutes": 24.234375,
+      "mean_connected_minutes": 26.855989583333333
+    },
+    {
+      "station_id": "loc_d86f5548d2abd4c53e45",
+      "station_name": "179-183 Hume St, Goulburn NSW 2580",
+      "station_address": "179-183 Hume St, Goulburn NSW 2580",
+      "completed_sessions": 48,
+      "energy_kwh": 1233.4,
+      "simulated_revenue_aud": 935.69,
+      "mean_charging_minutes": 23.9375,
+      "mean_connected_minutes": 27.063888888888886
+    },
+    {
+      "station_id": "loc_3d559705e2d2b3b1c57a",
+      "station_name": "Western Motorway, Sydney, 2766",
+      "station_address": "Western Motorway, Sydney, 2766",
+      "completed_sessions": 46,
+      "energy_kwh": 1169.5,
+      "simulated_revenue_aud": 927.6000000000001,
+      "mean_charging_minutes": 23.934782608695652,
+      "mean_connected_minutes": 26.720289855072462
+    },
+    {
+      "station_id": "loc_400f6652c04d116b9f2a",
+      "station_name": "20-22 Camden Rd Campbelltown NSW 2560 Australia",
+      "station_address": "20-22 Camden Rd Campbelltown NSW 2560 Australia",
+      "completed_sessions": 45,
+      "energy_kwh": 1149.8500000000001,
+      "simulated_revenue_aud": 903.01,
+      "mean_charging_minutes": 22.11111111111111,
+      "mean_connected_minutes": 25.770000000000003
+    },
+    {
+      "station_id": "loc_e9ab7149f5bb02c556b1",
+      "station_name": "1 Bay St, Sydney, 2037",
+      "station_address": "1 Bay St, Sydney, 2037",
+      "completed_sessions": 43,
+      "energy_kwh": 1045.57,
+      "simulated_revenue_aud": 771.61,
+      "mean_charging_minutes": 27.209302325581394,
+      "mean_connected_minutes": 30.158914728682173
+    },
+    {
+      "station_id": "loc_9ccb757a729fe4150b54",
+      "station_name": "20-22 Camden Rd Campbelltown NSW 2560 Australia",
+      "station_address": "20-22 Camden Rd Campbelltown NSW 2560 Australia",
+      "completed_sessions": 41,
+      "energy_kwh": 1042.5,
+      "simulated_revenue_aud": 848.03,
+      "mean_charging_minutes": 22.170731707317074,
+      "mean_connected_minutes": 24.857317073170734
+    },
+    {
+      "station_id": "loc_f693992a8efd5ae0c363",
+      "station_name": "201 Sloane St, Goulburn , 2580",
+      "station_address": "201 Sloane St, Goulburn , 2580",
+      "completed_sessions": 32,
+      "energy_kwh": 872.87,
+      "simulated_revenue_aud": 544.01,
+      "mean_charging_minutes": 25.1875,
+      "mean_connected_minutes": 28.430208333333336
+    },
+    {
+      "station_id": "loc_866d0a173051346c2f9f",
+      "station_name": "68 Lead St, Yass NSW 2582, Australia",
+      "station_address": "68 Lead St, Yass NSW 2582, Australia",
+      "completed_sessions": 32,
+      "energy_kwh": 851.37,
+      "simulated_revenue_aud": 657.3,
+      "mean_charging_minutes": 28.90625,
+      "mean_connected_minutes": 32.55
+    },
+    {
+      "station_id": "loc_d9bce93dcb435e337d86",
+      "station_name": "260 Victoria Avenue, Chatswood, NSW 2067",
+      "station_address": "260 Victoria Avenue, Chatswood, NSW 2067",
+      "completed_sessions": 31,
+      "energy_kwh": 811.1000000000001,
+      "simulated_revenue_aud": 626.9,
+      "mean_charging_minutes": 24.967741935483872,
+      "mean_connected_minutes": 27.424731182795696
+    },
+    {
+      "station_id": "loc_acc321eb9b4362da6256",
+      "station_name": "Corner Sturgeon St & Glenelg St Raymond Terrace NSW 2324 Australia",
+      "station_address": "Corner Sturgeon St & Glenelg St Raymond Terrace NSW 2324 Australia",
+      "completed_sessions": 35,
+      "energy_kwh": 795.8899999999999,
+      "simulated_revenue_aud": 542.2,
+      "mean_charging_minutes": 20.97142857142857,
+      "mean_connected_minutes": 23.41952380952381
+    }
+  ],
+  "deliveries": [
+    {
+      "received_at": "2026-10-30 08:33:17.426146+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/session_end",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:17.316342+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:17.207211+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:17.096961+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.986823+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.876619+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.766565+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.656689+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.551095+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.442306+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.332193+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.221661+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.111528+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:16.001392+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.898485+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/session_end",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.792249+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/session_end",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.682591+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.572249+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.470197+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.359735+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.249652+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.148859+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:15.040524+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:14.933990+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:14.823874+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:14.715837+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:14.615525+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:14.511495+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:14.403835+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    },
+    {
+      "received_at": "2026-10-30 08:33:14.293528+00:00",
+      "topic": "comp5339/group04/v2/notebook/20261030_043033_131171/meter",
+      "status": "accepted",
+      "error": null
+    }
+  ]
+}

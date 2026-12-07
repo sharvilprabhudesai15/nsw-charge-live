@@ -1,0 +1,28 @@
+{
+  "seed": 5339,
+  "start_aest": "2026-09-15T00:00:00",
+  "end_aest_exclusive": "2026-09-16T00:00:00",
+  "days": 1,
+  "meter_every_minutes": 1,
+  "dynamic_pricing": true,
+  "sessions_per_connector_day": {
+    "urban": 3.2,
+    "regional": 2.2
+  },
+  "wholesale_source": "real AEMO NSW1 original CSV",
+  "synthetic_attributes": [
+    "tariffs",
+    "sessions",
+    "vehicle assignment",
+    "meter readings",
+    "independent connector capacity"
+  ],
+  "timezone": "CSV naive fixed AEST UTC+10; event export converts to UTC; demand and peak adder use Australia/Sydney",
+  "rows": {
+    "stations": 430,
+    "prices": 10320,
+    "sessions": 4064,
+    "meters": 124603
+  },
+  "supplied_generator_sha256": "5db5579ff135b8d137dde2b44d630747e8be2351b3560614a6444f88c6a39167"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "events_per_run": {
+    "mqtt-full-20260915": 137031,
+    "rubric-capture-01": 464,
+    "network-1min": 1257,
+    "offline-cache-20260915": 137031
+  },
+  "meter_every_minutes": 1,
+  "native_source_and_notebook_syntax": "passed",
+  "source_data_preserved": true
+}

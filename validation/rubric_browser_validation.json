@@ -1,0 +1,39 @@
+{
+  "run_id": "rubric-capture-01",
+  "meter_every_minutes": 1,
+  "prefix_before": 153,
+  "before": {
+    "title": "NSW Charge live dashboard",
+    "mode": " Live MQTT replay",
+    "connection": "MQTT connected \u00b7 subscription ready \u00b7 fetched 3:36:41 pm AEDT \u00b7 refresh every 5 seconds",
+    "station": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488",
+    "popup": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488\n\nCabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488\nOperator: NRMA \u00b7 175 kW\n4 simulated connectors\nPlugs: CCS (Type 2); CHAdeMO; Type 2 (Socket Only)\nSA4: Richmond - Tweed\n\nCurrent received state\n\n$0.65/kWh \u00b7 1/4 occupied\n\nConnector 2 \u00b7 Hyundai Ioniq 5\n\n34.9 kW \u00b7 25.93 kWh \u00b7 SoC 81.3%\n\nEnergy (kWh)\n28.0\n0.0\n13:51\n14:15\nEvent time (NSW)\n25 received meters \u00b7 energy (kWh)\nStored history\n\n5 completed sessions \u00b7 167.14 kWh \u00b7 $113.37 simulated revenue\n\nTariff (AUD/kWh)\n0.8\n0.6\n00:00\n09:00\nEvent time (NSW)\n6 price events \u00b7 AUD/kWh",
+    "metrics": "Active sessions\n1\nLatest received state\nCompleted sessions\n5\nUnique session ends\nCompleted energy\n167.14\nkWh \u00b7 excludes active energy\nSimulated revenue\n$113.37\nAUD \u00b7 completed sessions\nUnique events\n153\n153 delivery records",
+    "timezone": "Australia/Sydney"
+  },
+  "after": {
+    "title": "NSW Charge live dashboard",
+    "mode": " Live MQTT replay",
+    "connection": "MQTT connected \u00b7 subscription ready \u00b7 fetched 3:36:43 pm AEDT \u00b7 refresh every 5 seconds",
+    "station": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488",
+    "popup": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488\n\nCabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488\nOperator: NRMA \u00b7 175 kW\n4 simulated connectors\nPlugs: CCS (Type 2); CHAdeMO; Type 2 (Socket Only)\nSA4: Richmond - Tweed\n\nCurrent received state\n\n$0.65/kWh \u00b7 1/4 occupied\n\nConnector 2 \u00b7 Hyundai Ioniq 5\n\n32.5 kW \u00b7 26.47 kWh \u00b7 SoC 82.0%\n\nEnergy (kWh)\n28.6\n0.0\n13:51\n14:16\nEvent time (NSW)\n26 received meters \u00b7 energy (kWh)\nStored history\n\n5 completed sessions \u00b7 167.14 kWh \u00b7 $113.37 simulated revenue\n\nTariff (AUD/kWh)\n0.8\n0.6\n00:00\n09:00\nEvent time (NSW)\n6 price events \u00b7 AUD/kWh",
+    "metrics": "Active sessions\n1\nLatest received state\nCompleted sessions\n5\nUnique session ends\nCompleted energy\n167.14\nkWh \u00b7 excludes active energy\nSimulated revenue\n$113.37\nAUD \u00b7 completed sessions\nUnique events\n154\n154 delivery records",
+    "timezone": "Australia/Sydney"
+  },
+  "popup_remained_open": true,
+  "final": {
+    "title": "NSW Charge live dashboard",
+    "mode": " Live MQTT replay",
+    "connection": "MQTT connected \u00b7 subscription ready \u00b7 fetched 3:38:05 pm AEDT \u00b7 refresh every 5 seconds",
+    "station": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488",
+    "popup": "Cabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488\n\nCabarita Beach Bowls and Sports Club, Cabarita Beach NSW 2488\nOperator: NRMA \u00b7 175 kW\n4 simulated connectors\nPlugs: CCS (Type 2); CHAdeMO; Type 2 (Socket Only)\nSA4: Richmond - Tweed\n\nCurrent received state\n\n$0.73/kWh \u00b7 0/4 occupied\n\nNo active session at this replay state.\n\nStored history\n\n14 completed sessions \u00b7 467.81 kWh \u00b7 $339.82 simulated revenue\n\nTariff (AUD/kWh)\n0.9\n0.6\n00:00\n21:00\nEvent time (NSW)\n10 price events \u00b7 AUD/kWh",
+    "metrics": "Active sessions\n0\nLatest received state\nCompleted sessions\n14\nUnique session ends\nCompleted energy\n467.81\nkWh \u00b7 excludes active energy\nSimulated revenue\n$339.82\nAUD \u00b7 completed sessions\nUnique events\n464\n929 delivery records",
+    "timezone": "Australia/Sydney"
+  },
+  "fresh_screenshot_sha256": {
+    "report/rubric_popup_early.png": "a63e2ddf7885989bc2fc1b0d877340c966dce44fd6885d439353dae5948d7952",
+    "report/rubric_popup_late.png": "26e3545f96e51f2737dfdf69fb5062067abecf836e32ec322d741772e147fb41",
+    "report/network_live_paused.png": "b22c5824470350c48e8ecc8c2b9b7e55da77c0e1121d79defa9ec3175debb03d",
+    "report/website_overview.png": "94f269c66d6a787368d89d813447e811bc85226308eac91e9b9cf6f1cf013927"
+  }
+}
