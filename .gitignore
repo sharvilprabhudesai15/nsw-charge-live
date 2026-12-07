@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.wal
+.DS_Store
+*.zip
+outputs/runs/
+
+# Prebuilt databases are included in the complete GitHub release ZIP.
+/database/ev_streaming.duckdb
+/database/aemo_cache_demo.duckdb
+/database/aemo_cache_mqtt.duckdb

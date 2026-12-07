@@ -1,0 +1,9 @@
+# Python 3.12 or 3.13. See validation/README.md for verified installation and run results.
+duckdb==1.5.5
+paho-mqtt==2.1.0
+pandas>=2.2.3,<3
+streamlit>=1.41,<2
+streamlit-folium>=0.24,<1
+folium>=0.19,<1
+plotly>=5.24,<7
+# Only needed to regenerate report: pip install -r requirements-report.txt
