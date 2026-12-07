@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">NSW Charge — EV data in motion</title><desc id="desc">MQTT event streaming, DuckDB analytics and a live charging dashboard. 430 locations, 137031 events and 54 automated tests.</desc>
+<defs><linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#091C24"/><stop offset="1" stop-color="#123A37"/></linearGradient><linearGradient id="accent" x2="0" y2="1"><stop stop-color="#6FEDD0"/><stop offset="1" stop-color="#25BA95"/></linearGradient></defs>
+<rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+<g fill="none" stroke="#5FE6BE" opacity="0.09"><circle cx="1110" cy="167" r="105"/><circle cx="1110" cy="167" r="155"/><circle cx="1110" cy="167" r="215"/><path d="M895 167h385M1110 0v360"/></g>
+<rect x="48" y="44" width="5" height="22" rx="2" fill="#69E7C3"/>
+<text x="68" y="61" fill="#85DCC4" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3">EV DATA IN MOTION</text>
+<text x="48" y="151" fill="#F2FAF7" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">NSW Charge</text>
+<text x="51" y="197" fill="#A8C6C0" font-family="Arial,Helvetica,sans-serif" font-size="23">One-minute telemetry. A clearer view of the network.</text>
+<text x="51" y="231" fill="#81A7A0" font-family="Arial,Helvetica,sans-serif" font-size="17">MQTT streaming · DuckDB analytics · Live dashboard</text>
+<path d="M50 264H865" stroke="#31534F"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="51" y="305" fill="#F3FAF7" font-size="28" font-weight="700">430</text><text x="118" y="304" fill="#8FB5AB" font-size="13" letter-spacing="1.2">LOCATIONS</text><path d="M256 284v26" stroke="#31534F"/><text x="288" y="305" fill="#F3FAF7" font-size="28" font-weight="700">137,031</text><text x="410" y="304" fill="#8FB5AB" font-size="13" letter-spacing="1.2">EVENTS</text><path d="M528 284v26" stroke="#31534F"/><text x="560" y="305" fill="#F3FAF7" font-size="28" font-weight="700">54</text><text x="609" y="304" fill="#8FB5AB" font-size="13" letter-spacing="1.2">AUTOMATED TESTS</text></g>
+<g transform="translate(1015 78)"><rect x="0" y="0" width="116" height="163" rx="21" fill="#153D38" stroke="#4B8778" stroke-width="2"/><rect x="19" y="22" width="78" height="65" rx="9" fill="#082720"/><path d="M61 32L40 59h17l-4 19 25-29H61z" fill="url(#accent)"/><rect x="31" y="106" width="54" height="7" rx="3.5" fill="#65DDB5"/><rect x="31" y="123" width="36" height="5" rx="2.5" fill="#35675B"/><path d="M116 46h15q17 0 17 19v73q0 19 16 19t16-19V86" fill="none" stroke="#76D6B7" stroke-width="7" stroke-linecap="round"/><rect x="171" y="68" width="19" height="31" rx="5" fill="#A3EBCB"/><path d="M176 69V57m9 12V57" stroke="#A3EBCB" stroke-width="5" stroke-linecap="round"/><path d="M-15 174h146" stroke="#4D8273" stroke-width="3" stroke-linecap="round"/></g>
+<text x="1014" y="302" fill="#87B3A6" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.5">NSW · AUSTRALIA</text>
+</svg>
